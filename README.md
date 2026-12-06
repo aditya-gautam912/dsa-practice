@@ -84,4 +84,5 @@ gcc solution.c -o solution
 | 137 | [Single Number II](problems/0137_single_number_ii/) | Medium | Array | [C](problems/0137_single_number_ii/solution.c) |
 | 139 | [Word Break II](problems/0139_word_break_ii/) | Hard | Array | [C](problems/0139_word_break_ii/solution.c) |
 | 140 | [Word Break II](problems/0140_word_break_ii/) | Hard | Array | [C](problems/0140_word_break_ii/solution.c) |
+| 149 | [Max Points on a Line](problems/0149_max_points_on_a_line/) | Medium | Array | [C](problems/0149_max_points_on_a_line/solution.c) |
 
