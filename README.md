@@ -86,4 +86,5 @@ gcc solution.c -o solution
 | 140 | [Word Break II](problems/0140_word_break_ii/) | Hard | Array | [C](problems/0140_word_break_ii/solution.c) |
 | 149 | [Max Points on a Line](problems/0149_max_points_on_a_line/) | Medium | Array | [C](problems/0149_max_points_on_a_line/solution.c) |
 | 152 | [Maximum Product Subarray](problems/0152_maximum_product_subarray/) | Medium | Array | [C](problems/0152_maximum_product_subarray/solution.c) |
+| 153 | [Find Minimum in Rotated Sorted Array](problems/0153_find_minimum_in_rotated_sorted_array/) | Medium | Array | [C](problems/0153_find_minimum_in_rotated_sorted_array/solution.c) |
 
